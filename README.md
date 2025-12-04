@@ -39,23 +39,20 @@ npm install
 
 # 运行示例
 npm run dev
-
-🚀 基本使用
-
+基本使用
+vue
 <script setup>
 // 引入表单设置组件
 import { FormDesign } from './components/index.js'
 </script>
+
 <template>
   <FormDesign></FormDesign>
 </template>
 
 <style scoped></style>
-
 🔧 技术栈
-框架：Vue 3 (Composition API + <script setup>)
+框架：Vue 3 
 UI 组件库：Element Plus
 核心能力：HTML5 Drag & Drop API（拖拽功能）
 构建工具：Vite
-
-
